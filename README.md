@@ -8,3 +8,5 @@ The goal is to score as many points as possible. You get to pick where you start
 1,2  
 -3,4  
 #### Output: 7
+
+In the current state, an input and output file is also needed but a slight modification can be used to adapt to how the user will provide input.
