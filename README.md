@@ -4,7 +4,7 @@ This is a Vankin's Mile algorithm that takes in an integer to serve as the n val
 The goal is to score as many points as possible. You get to pick where you start and you can move down or right, and the space that you move to is added to your score. You finish when you move off of the board on the bottom or right side. 
 
 ### Sample Input:
-2
-1,2
--3,4
+2  
+1,2  
+-3,4  
 #### Output: 7
